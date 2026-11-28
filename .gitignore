@@ -17,7 +17,6 @@ ENV/
 
 # Jupyter
 .ipynb_checkpoints/
-*.ipynb
 
 # Model artifacts (track with Git LFS if large)
 models/*.pkl
@@ -37,9 +36,3 @@ Thumbs.db
 .coverage
 htmlcov/
 .pytest_cache/
-
-# Streamlit
-.streamlit/
-
-# Data (optional: comment out if you want to track processed data)
-data/processed/
