@@ -1,0 +1,118 @@
+{
+  "n_rows": 2000,
+  "n_missing": 0,
+  "index_consistency": {
+    "MCV": {
+      "corr_recorded_vs_computed": -0.004713172811553033,
+      "mean_abs_diff": 12.02618127942925,
+      "pct_within_5pct": 23.400000000000002
+    },
+    "MCH": {
+      "corr_recorded_vs_computed": 0.0024095065821219384,
+      "mean_abs_diff": 4.137411433378042,
+      "pct_within_5pct": 21.85
+    },
+    "MCHC": {
+      "corr_recorded_vs_computed": -0.004934225985728678,
+      "mean_abs_diff": 1.618558561093142,
+      "pct_within_5pct": 58.5
+    }
+  },
+  "hct_over_hb": {
+    "mean": 2.9995913308471076,
+    "sd": 0.03760708010000197
+  },
+  "target_floor": {
+    "value": 0.5,
+    "n_at_floor": 410,
+    "pct_at_floor": 20.5
+  },
+  "floor_by_age": {
+    "[0, 10)": {
+      "n": 74,
+      "mean_retic": 1.455,
+      "pct_at_floor": 0.0
+    },
+    "[10, 20)": {
+      "n": 247,
+      "mean_retic": 1.263,
+      "pct_at_floor": 0.405
+    },
+    "[20, 30)": {
+      "n": 409,
+      "mean_retic": 1.063,
+      "pct_at_floor": 4.401
+    },
+    "[30, 40)": {
+      "n": 518,
+      "mean_retic": 0.866,
+      "pct_at_floor": 13.127
+    },
+    "[40, 50)": {
+      "n": 428,
+      "mean_retic": 0.737,
+      "pct_at_floor": 29.907
+    },
+    "[50, 60)": {
+      "n": 226,
+      "mean_retic": 0.636,
+      "pct_at_floor": 50.442
+    },
+    "[60, 100)": {
+      "n": 98,
+      "mean_retic": 0.529,
+      "pct_at_floor": 82.653
+    }
+  },
+  "anemia_label_vs_who": {
+    "Macrocytic": {
+      "False": 0,
+      "True": 38
+    },
+    "Microcytic": {
+      "False": 0,
+      "True": 38
+    },
+    "Mixed Deficiency": {
+      "False": 0,
+      "True": 49
+    },
+    "Normal": {
+      "False": 1630,
+      "True": 0
+    },
+    "Normocytic": {
+      "False": 1,
+      "True": 244
+    }
+  },
+  "ferritin_by_label": {
+    "Macrocytic": 55.2,
+    "Microcytic": 81.7,
+    "Mixed Deficiency": 54.2,
+    "Normal": 74.1,
+    "Normocytic": 69.9
+  },
+  "vif": {
+    "Hemoglobin": 90.2,
+    "Hematocrit": 90.2,
+    "Sex": 1.9,
+    "Ferritin": 1.4,
+    "RBC_Count": 1.3,
+    "Blood_Viscosity": 1.2,
+    "SpO2": 1.0,
+    "WBC_Count": 1.0,
+    "Age": 1.0,
+    "Platelet_Count": 1.0,
+    "MCV": 1.0,
+    "RDW": 1.0,
+    "MCH": 1.0,
+    "MCHC": 1.0,
+    "Storage_Days": 1.0
+  },
+  "ablation_drop_indices": {
+    "r2_all": 0.49465954899734965,
+    "r2_without_MCV_MCH_MCHC": 0.49512322054124,
+    "diff": -0.0004636715438903205
+  }
+}
